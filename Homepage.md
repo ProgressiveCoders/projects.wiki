@@ -1,9 +1,6 @@
 Welcome to the Projects wiki!
 
-# Data / Platform
-
-# Voter Contact
-
-# Activism
-
-# Organization
+* [Data / Platform]
+* [Voter Contact]
+* [Activism]
+* [Organization]
