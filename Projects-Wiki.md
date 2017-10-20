@@ -6,6 +6,6 @@ ProgCode Projects Wiki, by Category
 * [Govt Accountability](Govt-Accountability)
 * [Humanitarianism](Humanitarianism)
 * [Media](Media)
-* [Volunteer Opportunities](Volunteer-Opportunities)
+* [Voter Contact](Voter-Contact)
 
 
