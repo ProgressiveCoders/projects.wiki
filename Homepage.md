@@ -9,6 +9,6 @@ Welcome to the ProgCode/Projects Wiki!
 * [Volunteer Opportunities](Volunteer-Opportunities)
 * [Voter Contact](Voter-Contact)
 * [Job Opportunities](Job-Opportunities)
-* [Community Offers](Community Offers)
+* [Community Offers](Community-Offers)
 
 
