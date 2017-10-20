@@ -7,8 +7,5 @@ Welcome to the ProgCode/Projects Wiki!
 * [Humanitarianism](Humanitarianism)
 * [Media](Media)
 * [Volunteer Opportunities](Volunteer-Opportunities)
-* [Voter Contact](Voter-Contact)
-* [Job Opportunities](Job-Opportunities)
-* [Community Offers](Community-Offers)
 
 
