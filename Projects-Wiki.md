@@ -1,4 +1,4 @@
-Welcome to the ProgCode/Projects Wiki!
+ProgCode Projects Wiki, by Category
 
 * [Activism: Organizing](Activism-Organizing)
 * [Activism: Telephony](Activism-Telephony)
